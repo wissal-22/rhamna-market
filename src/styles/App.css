@@ -1,0 +1,29 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f5f7f2; color: #22301f; }
+.app { max-width: 1200px; margin: 0 auto; padding: 16px; }
+
+.header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;
+  padding: 20px 24px; border-radius: 10px; background: #35502b; color: #fff; }
+.header h1, .header p { margin: 0; }
+.header-badges { display: flex; gap: 8px; flex-wrap: wrap; }
+.header-badge { background: #e8b84a; color: #22301f; padding: 6px 12px; border-radius: 20px; font-weight: 600; }
+
+/* Classe pour SearchFilterBar (Membre 2) */
+.filters-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 16px 0;
+  padding: 16px; background: #fff; border: 1px solid #dce3d5; border-radius: 10px; }
+.filters-bar input[type="text"], .filters-bar input[type="search"] { flex: 1 1 220px; padding: 8px 12px; }
+
+/* Liste à gauche, fiche détail à droite */
+.catalog-layout { display: flex; align-items: flex-start; gap: 16px; }
+.catalog-layout > :first-child { flex: 1; min-width: 0; }
+.catalog-layout > :nth-child(2) { flex: 0 0 320px; }
+
+/* Classe pour ProductList (Membre 3) */
+.product-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px; }
+
+.footer { margin-top: 32px; padding: 16px; text-align: center; border-top: 1px solid #dce3d5; }
+
+@media (max-width: 768px) {
+  .catalog-layout { flex-direction: column; align-items: stretch; }
+  .catalog-layout > :nth-child(2) { flex-basis: auto; order: -1; }
+}
