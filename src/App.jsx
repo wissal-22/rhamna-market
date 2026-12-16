@@ -1,4 +1,3 @@
-import "./styles/App.css";
 // Version 1 : branche feat/header-socle (Header + Footer seulement)
 import Header from "./components/Header.jsx";
 import Footer from "./components/Footer.jsx";
